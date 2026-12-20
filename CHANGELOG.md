@@ -1,0 +1,154 @@
+# Changelog
+
+## 1.8.0: guns, loot and healing
+
+- **Guns.** Assault rifle and pump shotgun in grey, green, blue, purple and gold.
+  - Hitscan bullets with bloom, which grows while firing, moving or in the air. Headshots count above the neck.
+  - **AR:** magazine 30, 0.15 s between shots, 2.5 s reload.
+  - **Shotgun:** magazine 5, 0.9 s between shots, 10 pellets. Loads one shell every 0.5 s, and shooting stops the reload.
+    - Full damage out to 7 m, falling to 35% at 22 m. Nothing past 30 m.
+  - Damage by rarity, grey to gold:
+
+    | Gun | Body | Head |
+    |---|---|---|
+    | AR | 5/5/6/6/7 | 8/8/9/10/11 |
+    | Shotgun (all pellets) | 20/21/22/23/24 | 30/32/33/35/36 |
+
+  - Bullets damage builds as well as players.
+  - R reloads (rebindable; shares R with build Rotate).
+  - Detailed models in the hand, on the ground (glow, plus a beam for blue and up) and on the item bar.
+  - Tracers, muzzle flash and light, sparks, dust, bullet holes, shell casings and a shotgun pump. Gun sounds and a headshot ding.
+  - HUD: magazine and reserve, a crosshair that opens with bloom, and a reload bar.
+- **Ammo.** AR ammo comes in boxes of 60, shells in boxes of 10. Walk over a box to take it. You can carry at most 250 of each.
+- **Chests** drop 2-4 items, plus ammo most of the time. Guns are most of the loot, then potions. Wands are rare: only Storm, Vortex and Heart.
+- **Potions heal over time.** One click starts drinking, and the potion is used up right away. Full and half take 5 s, quarter 3 s, mini 2 s. Letting go or taking damage doesn't stop it. Switching items does.
+- **Storm:** 1 s of grace each time you enter it.
+- **Damage numbers.** Hits on the same player add up into one big number above their head, shown through walls. It fades and resets 1 s after the last hit. Yellow for headshots.
+
+## 1.7.3: camera
+
+- **Camera collision:** the third-person camera no longer passes through walls, builds or the ground. With your back to a wall you're close to first person, and your own body hides so it doesn't block the view (its shadow stays).
+- **Look up:** you can look almost straight up (88 degrees, was 65).
+
+## 1.7.2: storm screen and full map
+
+- The purple storm screen now shows exactly while you're taking storm damage. Before, it could come on near the storm's edge without any damage.
+- The full map (M) now shows the next circle, the storm edge and the guide line.
+
+## 1.7.1: edit grid fit
+
+- The edit grid fits the piece: sized to the build cell and sitting right on its face.
+- Stairs tiles follow the stairs' walking surface, and edited stairs keep their slope.
+- Nicer tiles: rounded, see-through, with a bright rim. The tile you aim at pulses, and tiles pop in when you start editing.
+- Edited pieces keep their texture like the originals.
+
+## 1.7.0: editing builds
+
+Editing of your own walls, floors and stairs.
+
+- **Edit:** look at one of your pieces and press **G**. Blue tiles appear: 3×3 on walls, 2×2 on floors and stairs. Click or drag to select tiles; selected tiles turn grey and are cut out. Press **G** again to confirm. **Right-click** resets the piece, **Esc** cancels. Other players' pieces flash red.
+- **Walls** (tiles numbered 1-9 like a keypad):
+  - one tile in the top or middle row: window;
+  - middle and bottom of one column: door, which opens and closes with **E** for anyone and swings away from you; add the top tile for a tall door;
+  - any 3-tile corner (1-2-4, 2-3-6, 4-7-8, 6-8-9): peanut butter, cutting the wall diagonally in half;
+  - a 2×2 bottom corner: half arch;
+  - the bottom two rows: arch;
+  - anything else: square holes where you cut.
+- **Floors:** each cut tile is a quarter hole.
+- **Stairs:** drag across two tiles to turn the stairs that way. Drag along the way they go for half-width stairs. Drag an L over three tiles for corner stairs with a landing.
+- **Settings > Editing:** rebind the keys, **Simple edit** (G cycles door, window, half wall, arch, peanut butter, whole) and **Auto-confirm** (the edit applies when you let go of the mouse).
+- Edits are shared with everyone in the match, including players who join late.
+
+## 1.6.5: menu, HUD and map fixes
+
+- The settings window is solid and no longer overlaps the exit menu or Options panel.
+- The Settings button sits inside the exit menu.
+- Storm panel lines no longer overlap or get cut off.
+
+## 1.6.4: glider close and reopen
+
+- While dropping, Space closes the glider so you freefall again, and opens it again, as often as you like. Once you're 120 above the ground it opens by itself and stays open.
+
+## 1.6.3: storm high up
+
+- The screen no longer turns purple when you're high above the safe zone (dropping, gliding, tall builds), and you don't take storm damage up there. Only your distance from the centre counts.
+
+## 1.6.2: crash fix
+
+- Fixed the crash when pressing 3 and the crash during the drop.
+
+## 1.6.1: fixes
+
+- Settings moved into the game's menus.
+- Z / X / C build wall / floor / stairs.
+- Crash guard: an error in the player's per-frame code is logged and the game keeps running instead of shutting down.
+
+## 1.6.0: glider drop and inventory
+
+Everyone in the match needs this version.
+
+| Time | What happens |
+|---|---|
+| 0:00–0:20 | Place your pin on the map |
+| 0:20 | You spawn 450 above your pin (was 150) |
+| 0:20–0:50 | Drop: freefall, then the glider, which opens by itself 120 above the ground or earlier with Space. No storm shows. |
+| 0:50 | Phase 1 starts and the first circle appears |
+
+- The glider is an orange and white paraglider that unfolds, banks into turns and folds away on landing. Everyone sees everyone's glider.
+- No fall damage and no redeploy.
+- Pickups go to your first open slot or top up a matching potion stack, and only swap with what you're holding when all 5 slots are full.
+- Picking something up in build mode no longer replaces the build wand.
+- **Tab** opens the inventory: click a slot, then another, to swap them.
+- Storm panel: "Pick your landing spot", then "Dropping", then the phase, with seven phase boxes and the current damage and circle size.
+
+## 1.5.0: settings screen
+
+- **Key bindings** for movement, combat, building and other controls. Red means two actions share a key.
+- **Mouse & view:** sensitivity (0.1x to 4x), invert Y and field of view (50 to 120).
+- Build pieces default to Z (wall), X (floor), C (stairs). Controls help moved to F1.
+- Settings are saved and kept between games.
+
+## 1.4.0: HUD
+
+- **Damage numbers** over the players you hit, and your match total on the end screen.
+- **Kill feed** on the right, your eliminations in yellow.
+- **Storm panel** at the top, e.g. "Phase 3/7 · closes in 0:42", plus how far the safe zone is when you're outside it.
+- **FPS and ping** top left. F3 hides or shows them.
+
+## 1.3.0: map and fixes
+
+- The map and minimap show the storm's current edge as a purple circle, and the next circle as a white ring.
+- Esc closes the big map.
+- Fixed error spam from the build wand when you're outside the build grid.
+
+## 1.2.0: slower early storm
+
+- Phases 1-3 give more time to loot and set up: phase 1 waits 120 s and closes over 120 s, phase 2 waits 90 s and closes over 75 s, phase 3 waits 60 s.
+
+## 1.1.0: solo mode
+
+When you're the only player in a match:
+
+- The drop starts after 15 seconds instead of waiting for a second player.
+- You can't win; only the storm or falling off the island ends your run.
+- "Solo mode" shows at the top, and the end screen shows how long you survived and the storm phase you reached.
+
+Also: the storm clock starts when the drop begins, and modded copies from different versions don't share matches.
+
+## 1.0.0: storm
+
+The storm runs in seven set phases, shows the next circle ahead of time and closes completely.
+
+| Phase | Wait | Closing time | Width after | Damage per tick |
+|---|---|---|---|---|
+| 1 | 120 s | 120 s | 800 | 1 |
+| 2 | 90 s | 75 s | 500 | 1 |
+| 3 | 60 s | 45 s | 300 | 2 |
+| 4 | 30 s | 30 s | 150 | 3 |
+| 5 | 20 s | 30 s | 75 | 5 |
+| 6 | 10 s | 20 s | 25 | 5 |
+| 7 | 10 s | 15 s | 0 | 10 |
+
+- The next circle shows on the map and minimap as soon as the previous one finishes closing, with a line pointing to it while you're outside.
+- The host picks each circle, so everyone sees the same storm.
+- Modded and unmodded copies are kept in separate matches.
