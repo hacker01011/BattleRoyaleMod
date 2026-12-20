@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.1: camera and icon fixes
+
+- Fixed the camera shaking when it was pulled in by walls, builds or the ground.
+- You can now look straight down.
+- Gun icons on the item bar are much bigger: they fill the slot, side-on, lit like the other items.
+
 ## 1.8.0: guns, loot and healing
 
 - **Guns.** Assault rifle and pump shotgun in grey, green, blue, purple and gold.
