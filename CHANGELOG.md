@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.2: updater fix
+
+- The update check now always runs and shows its result at the bottom left of the menus ("up to date", "couldn't check" with the reason), with a **Check for updates** button.
+- It tries again when you return to the menu after a failed check, and gives up on a stuck check after 20 seconds.
+- Copies on 1.8.0 or 1.8.1 can't update themselves (their checker never started): they need this version once by hand.
+
 ## 1.8.1: camera and icon fixes
 
 - Fixed the camera shaking when it was pulled in by walls, builds or the ground.
