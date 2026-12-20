@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.8.4: the secret vault
+
+- **Secret vault.** Walk into the black mine opening at the top of the rail ramp in Cavernous Cliffs to enter a mine tunnel that leads to a vault.
+  - 2 rare chests: 3 items each, blue or better, more wands, big potions and ammo.
+  - 3–4 normal chests and some ammo boxes.
+  - Walk into the daylight at the end of the tunnel to get back out.
+- **Teleporter.** Stand on the vault's pad for 1 second to go to a hidden room under the lake by the middle stilt hut in Lake of Mana, and back. Anyone nearby sees the swirl and hears it.
+- **Lake room.** Has a glass ceiling, so you can watch anyone wading through the lake above. Get in or out through a hatch beside the hut's ramp.
+- Fixed: the storm did no damage if you were outside the circle without walking out through its edge (e.g. landing outside it, or standing on high ground).
+- Fixed: the mouse stayed locked after you were eliminated.
+
 ## 1.8.3: update check reads its file properly
 
 - The update check could reach GitHub but couldn't read the version file ("latest.json didn't make sense"). It now reads it with its own reader.
