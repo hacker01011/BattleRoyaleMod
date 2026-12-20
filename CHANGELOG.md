@@ -24,6 +24,8 @@
 - **Potions heal over time.** One click starts drinking, and the potion is used up right away. Full and half take 5 s, quarter 3 s, mini 2 s. Letting go or taking damage doesn't stop it. Switching items does.
 - **Storm:** 1 s of grace each time you enter it.
 - **Damage numbers.** Hits on the same player add up into one big number above their head, shown through walls. It fades and resets 1 s after the last hit. Yellow for headshots.
+- **Auto-update.** At the main menu the game checks for a newer mod version. Click **Update** and it downloads it, checks it, closes, installs it and opens again.
+- Only players on the same mod version are matched together.
 
 ## 1.7.3: camera
 
