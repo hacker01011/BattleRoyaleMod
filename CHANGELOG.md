@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.8.5: vault fixes
+
+- The mine opening only pulls you in when you walk into the black opening itself, not when you're just nearby.
+- The vault's teleporter was inside a pillar; it's now in the open.
+- More vault chests: 3 rare and 6 normal.
+- Chests throw items to the front and away from walls, so items no longer get stuck in walls (all chests, for every player).
+- The room under the lake is bigger (30×30) with a 22×22 glass ceiling that shimmers like water. While you're inside, the lakebed is hidden so you can see the water and anyone wading above.
+
 ## 1.8.4: the secret vault
 
 - **Secret vault.** Walk into the black mine opening at the top of the rail ramp in Cavernous Cliffs to enter a mine tunnel that leads to a vault.
