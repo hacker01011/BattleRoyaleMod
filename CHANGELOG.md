@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.3: update check reads its file properly
+
+- The update check could reach GitHub but couldn't read the version file ("latest.json didn't make sense"). It now reads it with its own reader.
+- Copies on 1.8.2 or older need this version once by hand; after that, updates install from the menu.
+
 ## 1.8.2: updater fix
 
 - The update check now always runs and shows its result at the bottom left of the menus ("up to date", "couldn't check" with the reason), with a **Check for updates** button.
