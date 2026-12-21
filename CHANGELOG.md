@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.5: jump-blast fix, take 2
+
+- **Jump-blast boost should fire now.** The mod looked for your player in a way that could miss it, so your jumps still weren't noticed. It now matches your own player directly.
+- **Jump-blast logging.** Every time your own blast hits you, the game log notes whether you were in the air, whether your jump was seen and whether the boost fired, so any remaining problem can be pinned down from one test.
+
 ## 1.9.4: jumping fixed
 
 - **You can jump again.** 1.9.2's step-by-step movement could leave the game thinking you weren't standing on the ground, and once that started you couldn't jump for the rest of the match. Now only really fast moves (being blasted) are split into steps, walking and sprinting move exactly as before, and a split move that touches the ground still counts as standing.
