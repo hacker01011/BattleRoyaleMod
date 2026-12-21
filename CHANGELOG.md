@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.8.8: the storm cave
+
+- **Storm cave on Winter Mountain:** a narrow crack in the mountain's side with a faint purple glow. Walk into it to slip through sideways (the screen squeezes shut, then opens inside). Walk back into the crack at the end of the passage to get out.
+  - A storm-lit ice cavern: purple crystals, icicles, creeping mist, a storm vortex on the ceiling and lightning flashes.
+  - A hologram of the island over a stone table: the storm now in white, the next circle in yellow, and the cave as a red dot.
+  - A gold chest that always has a gold (legendary) storm wand.
+  - A pedestal with 3 Storm Flips, the only ones in the match.
+- **Storm Flip** (new throwable, stacks to 3): aim and throw like a launch pad. Where it lands a bubble grows to 10 m across over 4.5 s, holds 10 s, then collapses.
+  - Thrown into the safe zone: a purple storm bubble. Anyone inside takes 2 damage a second.
+  - Thrown into the storm: a blue air bubble. Anyone inside takes no storm damage.
+- **Stronger storm:** a tall swirling purple wall with lightning flickers marks the storm's edge from far away. Inside the storm: a heavier purple tint, fog, crackling, and the screen edges pulse with each hit.
+
+## 1.8.7: tweaks
+
+- Launch pads stack up to 3 in one slot (shown as x2, x3), and only 7% of chests have one. The middle gold vault chest still always does.
+- Generators drain your mana 1 every 0.1 s down to 0 instead of all at once.
+- While drinking a potion you can't sprint and you walk at 60% speed.
+- The big map shows each area's name (the areas are shuffled every match, so the names follow them).
+- The vault and lake room radars face into the room, and are bigger and brighter.
+
 ## 1.8.6: launch pads and hideout gadgets
 
 - **Launch pad** (new item, 15% from any chest; the middle gold vault chest always has one). Hold fire to aim (an arc and a ghost pad show where it lands), let go to throw. It lasts 30 seconds. Step on it to fly about 40 m up; the glider opens by itself at the top. No weapons until you land, and the glider isn't forced open near the ground.
