@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.8: jump-blast toned down
+
+- Storm wand jump-blast toned down: the launch is now 6% of the blast's strength (was 15%). A full-sprint jump-blast with the strongest Storm wand goes about 35 m/s and about 75 m. The 1-tile lift is unchanged.
+
 ## 1.9.7: jump-blast lift
 
 - Storm wand jump-blast always lifts you at least 1 building tile (5 m) and never pushes you down. Aiming so it pushes you upward still adds more height.
