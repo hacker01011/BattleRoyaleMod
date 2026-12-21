@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.8.6: launch pads and hideout gadgets
+
+- **Launch pad** (new item, 15% from any chest; the middle gold vault chest always has one). Hold fire to aim (an arc and a ghost pad show where it lands), let go to throw. It lasts 30 seconds. Step on it to fly about 40 m up; the glider opens by itself at the top. No weapons until you land, and the glider isn't forced open near the ground.
+- **Energy from chests:** every chest drops a glowing crystal worth 30 building energy. Walk over it to pick it up.
+- **Quick build keys:** the Wall key (Z) turns build mode on with the wall picked; Slot 1 (1) while building goes back to your first item.
+- **Lake hatch** moved under the stilt house.
+- **Lake water:** the camera stays just above the surface while you're in the water, so the lake keeps its crystal look instead of turning to fog.
+- **Generator** in the vault and the lake room: press E to start it and every 30 s to keep it going. While it runs, the storm doesn't hurt anyone in that room. Whoever fuels it has their mana held at 0, and it only starts coming back 10 s after the generator stops.
+- **Radar** in a corner of both rooms: a green sweep covering that whole area. Players only show (or move) when the sweep line passes them.
+- **Loot shelf** in both rooms: every minute, if it's empty, it gets ammo or 30 energy.
+- **Periscope** in the lake room: press E to look out over the lake from above the hut (E or Esc to stop).
+
 ## 1.8.5: vault fixes
 
 - The mine opening only pulls you in when you walk into the black opening itself, not when you're just nearby.
