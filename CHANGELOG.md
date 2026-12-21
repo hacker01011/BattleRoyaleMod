@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.9.2: jump-blast arcs
+
+- **Storm wand jump-blast reworked.** It now launches you at 15% of the blast's strength (still up to x3 when sprinting), but you keep that speed through the air: gravity curves you into an arc instead of the push fading out. When you land you skid to a stop, the speed halving every 0.1 s (about 3 tiles from top speed). Scraping along a wall still slows you quickly. The upward part of a jump-blast is capped at about 4 tiles high.
+- **No more sinking into the ground.** Fast moves are done in small steps, so a big push can't carry you through the ground or a wall.
+
 ## 1.9.1: jump-blast
 
 - **Knockback is the same at any frame rate.** Every push now halves every 0.025 s. Before, it halved every frame, so low frame rates threw you farther.
