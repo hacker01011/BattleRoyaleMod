@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0: storm cave intel
+
+- The storm cave hologram now shows three lines: **purple** for where the storm wall really is right now, **white** for the next circle (the one on everyone's map), and **yellow** for the circle after that, which only the cave can show. The storm now picks each circle one phase early so the yellow one is always right.
+- A radar machine in a corner of the storm cave: a zoomed-in map of the slope around the crack under the green sweep. It only sees players within 50 m of the crack.
+- Storm Flip bubbles are twice as big: 20 m across.
+- Opening the mod settings (F2) in a match now writes every wand's real spell stats to the game log.
+
 ## 1.8.9: stacking fixes
 
 - Launch pads and Storm Flips now stack properly: the one in your hands pulls in matching ones from any slot, up to 3.
