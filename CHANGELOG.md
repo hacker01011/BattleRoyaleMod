@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.9: stacking fixes
+
+- Launch pads and Storm Flips now stack properly: the one in your hands pulls in matching ones from any slot, up to 3.
+- Full potions stack to 2.
+
 ## 1.8.8: the storm cave
 
 - **Storm cave on Winter Mountain:** a narrow crack in the mountain's side with a faint purple glow. Walk into it to slip through sideways (the screen squeezes shut, then opens inside). Walk back into the crack at the end of the passage to get out.
