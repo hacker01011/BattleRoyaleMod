@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.6: jump-blast fix
+
+- Storm wand jump-blast fixed: the game marks a blast with the wand's ID, not yours, so the mod never knew a blast was your own. It now checks whose hand the wand is in.
+- Jumps are also tracked every frame by a separate watcher, so the boost doesn't rely on the movement hook.
+- "JUMP-BLAST x1.0-x3.0" shows on screen when one fires.
+
 ## 1.9.5: jump-blast fix, take 2
 
 - **Jump-blast boost should fire now.** The mod looked for your player in a way that could miss it, so your jumps still weren't noticed. It now matches your own player directly.
