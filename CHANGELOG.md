@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.4: jumping fixed
+
+- **You can jump again.** 1.9.2's step-by-step movement could leave the game thinking you weren't standing on the ground, and once that started you couldn't jump for the rest of the match. Now only really fast moves (being blasted) are split into steps, walking and sprinting move exactly as before, and a split move that touches the ground still counts as standing.
+
 ## 1.9.3: jump-blast fix
 
 - **The storm wand jump-blast actually works now.** The mod only noticed your jump while something was already pushing you, so a jump made before the blast was never seen and you got a normal short push instead. Jumps are now noticed every frame, so your first blast after a jump gets the boost: the arc through the air and the skid on landing.
