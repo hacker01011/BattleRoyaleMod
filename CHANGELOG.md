@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.1: jump-blast
+
+- **Knockback is the same at any frame rate.** Every push now halves every 0.025 s. Before, it halved every frame, so low frame rates threw you farther.
+- **Storm wand jump-blast.** Jump, then hit yourself with your own storm wand blast while in the air: that push halves every 0.1 s instead, and your speed in the direction it pushes you multiplies it (x1 standing, about x2 walking, x3 at a full sprint). Once per jump. A common storm wand sprint-jump-blast goes about 43 m, a gold one about 108 m.
+- **Heart wand shields stop bullets.** Gun shots stop at someone else's shield and do no damage behind it.
+- **Lake camera fix.** The tinted underwater overlay no longer flickers on while wading; the lake looks the same from every angle.
+
 ## 1.9.0: storm cave intel
 
 - The storm cave hologram now shows three lines: **purple** for where the storm wall really is right now, **white** for the next circle (the one on everyone's map), and **yellow** for the circle after that, which only the cave can show. The storm now picks each circle one phase early so the yellow one is always right.
