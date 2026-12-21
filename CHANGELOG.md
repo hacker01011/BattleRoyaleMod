@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.9.7: jump-blast lift
+
+- Storm wand jump-blast always lifts you at least 1 building tile (5 m) and never pushes you down. Aiming so it pushes you upward still adds more height.
+- The same blast hitting you twice no longer cancels the boost (that's why it used to vanish almost instantly).
+- Removed the on-screen "JUMP-BLAST" test text.
+
 ## 1.9.6: jump-blast fix
 
 - Storm wand jump-blast fixed: the game marks a blast with the wand's ID, not yours, so the mod never knew a blast was your own. It now checks whose hand the wand is in.
