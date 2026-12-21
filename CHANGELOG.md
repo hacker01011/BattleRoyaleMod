@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.3: jump-blast fix
+
+- **The storm wand jump-blast actually works now.** The mod only noticed your jump while something was already pushing you, so a jump made before the blast was never seen and you got a normal short push instead. Jumps are now noticed every frame, so your first blast after a jump gets the boost: the arc through the air and the skid on landing.
+
 ## 1.9.2: jump-blast arcs
 
 - **Storm wand jump-blast reworked.** It now launches you at 15% of the blast's strength (still up to x3 when sprinting), but you keep that speed through the air: gravity curves you into an arc instead of the push fading out. When you land you skid to a stop, the speed halving every 0.1 s (about 3 tiles from top speed). Scraping along a wall still slows you quickly. The upward part of a jump-blast is capped at about 4 tiles high.
