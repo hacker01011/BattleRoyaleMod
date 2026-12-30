@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.0.1: storm update
+
+- **Storm split** in half of all matches: phases 2-3 become two 130 m circles 60-80 m apart (35 s warning, 45 s close, 45 s pinch), then they merge into the normal 150 m circle over 40 s. Damage 1, then 2 during the merge. Both circles show on the map, minimap and storm cave hologram, and each gets its own storm wall.
+- **Off-centre zones** from phase 5: the next circle can slide partly outside the current one.
+- **Storm Flip upgrade:** air bubbles last 15 s and show on the map. Within 20 m of the safe zone, a 5 m safe corridor joins the bubble to the zone for its last 6 s; otherwise it implodes and launches everyone inside about 8 m up and 15 m toward the zone. Storm Flips no longer stack.
+- **Storm Surge:** after a shrink, if more players are alive than the cap (16 after phases 2-3, then 12, 8, 5), players below the cut-off by net damage take 12 damage every 5 s after a 20 s warning. On-screen meter. Off in solo; the host can turn it off in Settings > Other.
+
+## 2.0.0: loot update
+
+- **New weapons:** SMG and Revolver, alongside the AR and Pump Shotgun. Each has 5 rarities: +5% damage per tier, faster reload from Rare, tighter bloom from Epic.
+- **Damage fall-off** at range for every gun. New blue **light ammo** for the SMG and Revolver.
+- **Chests:** 2-3 items (3 in vault rare chests), never two of the same weapon, matching ammo with every weapon. Rolls: Weapon 49%, Heal 25%, Utility 20%, Wand 6%.
+- **Knockback Grenade:** thrown like a launch pad, goes off after 1.2 s or on hitting a build or player, knocks everyone within 5 m about 6 m up and 10 m away. No damage. Drops 3, stacks to 6.
+- Storm Flips can drop from Rare-or-better chests. Launch pad height trimmed to 32 m.
+
 ## 1.9.8: jump-blast toned down
 
 - Storm wand jump-blast toned down: the launch is now 6% of the blast's strength (was 15%). A full-sprint jump-blast with the strongest Storm wand goes about 35 m/s and about 75 m. The 1-tile lift is unchanged.
