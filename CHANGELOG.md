@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.2: longer storm split
+
+- **Longer storm split:** 45 s telegraph (the two circles show as dotted outlines), 60 s forming at 1 damage, 90 s pinch at 1 damage, 60 s merge at 2 damage. Phases 4-7 then run as normal.
+- **The merge lands somewhere new:** the 150 m circle is a random spot fully inside the 400 m circle, at least 40 m from the middle of the gap, so camping the midpoint doesn't pay off.
+- **One zone where they meet:** when the two circles overlap, the edges inside the other circle disappear from the map, minimap, storm cave hologram and storm walls.
+
 ## 2.0.1: storm update
 
 - **Storm split** in half of all matches: phases 2-3 become two 130 m circles 60-80 m apart (35 s warning, 45 s close, 45 s pinch), then they merge into the normal 150 m circle over 40 s. Damage 1, then 2 during the merge. Both circles show on the map, minimap and storm cave hologram, and each gets its own storm wall.
