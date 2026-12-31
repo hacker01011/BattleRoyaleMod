@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.3.2: lobby playground
+
+- **Fixed:** with bots on, the match could end with "Better luck next time" while you were still picking your landing spot.
+- **The pre-game lobby is a playground:**
+  - guns, building, editing, the pickaxe, grenades, launch pads, Storm Flips, potions, ziplines and campfires all work while you wait;
+  - everyone has 1000 energy, kept topped up;
+  - lots of loot lies around and keeps coming back.
+- **Lobby damage is on.** When you're eliminated, you're back 3 s later somewhere random with everything you had. Kills show in the kill feed.
+- **Lobby bots:** bots join the lobby when you host and loot, fight and build there. The same bots (names and tiers) then drop into the match.
+- **When the match starts,** nothing from the lobby carries over: loot, energy and builds stay behind.
+
 ## 2.3.1: bots, building and island update
 
 Everything since 2.0.2 (2.0.3 to 2.3.0 were never released on their own).
