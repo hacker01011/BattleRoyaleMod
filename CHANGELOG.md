@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.3.3: smarter bots, better lobby
+
+**Bots**
+- **No gun, no fight:** a bot without a usable gun ignores enemies and goes looting instead.
+- **Out of range:** bots walk or run straight at an enemy beyond their gun's range instead of strafing.
+- **In range:** calmer sidesteps, and sometimes they stand still to shoot.
+- **Lobby bots** have 1000 energy and plenty of ammo, and build ramps, walls and boxes for fun.
+
+**Lobby**
+- **Throwables work:** Storm Flips, launch pads and grenades can be thrown, and ziplines work.
+- **Infinite ammo:** your reserve ammo stays full.
+- **More loot:** about 200 items on the ground, topped up every 2 seconds.
+
 ## 2.3.2: lobby playground
 
 - **Fixed:** with bots on, the match could end with "Better luck next time" while you were still picking your landing spot.
