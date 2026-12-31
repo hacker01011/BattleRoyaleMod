@@ -1,5 +1,39 @@
 # Changelog
 
+## 2.3.1: bots, building and island update
+
+Everything since 2.0.2 (2.0.3 to 2.3.0 were never released on their own).
+
+**Bots**
+- **Matches fill up to 20 players with bots** when you host. Settings > Other > Bots: Off, Chill (all Casual), Balanced (50% Casual, 35% Average, 15% Strong) or Sweaty (20/40/40).
+- **Three skill tiers:** Casual (+35% bloom, 0.55 s reactions, up to 5% headshots), Average (+20%, 0.40 s, 8%) and Strong (+10%, 0.30 s, 12%).
+- **Fairness rules:** bots only target what they can see and give up 1.5 s after losing sight. Their first shot at someone they just spotted goes at the body, and their aim is never perfect.
+- **What bots do:**
+  - drop toward chests, loot guns, ammo, potions and launch pads, and pick the right gun for the range;
+  - rotate with the storm and the split;
+  - fight players and each other, and heal when safe.
+- **Building and the island:** bots gather energy from props and build to defend: a wall and ramp when shot, and Average or Strong bots box up under 45 HP and repair their builds. They also open landed supply drops, buy from vending machines, light campfires, use launch pads and ziplines, and hunt during a Storm Surge.
+- Bots show in the kill feed, count as eliminations and drop their loot. You win once the bots are gone too.
+
+**Building**
+- **New building:** tiles are 4.2 m wide by 3.4 m tall.
+- **Build health:** pieces start at 100 HP and charge to 300, with bricks that fill in and see-through holes as they take damage. Each gun does its own structure damage.
+- **Edits:** door, window, half wall, low wall, corner peek and diagonal.
+- **Structure support:** pieces with nothing under them collapse.
+- **Repair:** press J on your own build to repair it to full. The prompt only shows when it's actually missing health.
+- **Pickaxe (F):** works even from build mode. It does 75 damage to builds and 10 to players, and gives 10 energy per hit on props. Eliminations give +100 energy and +25 HP.
+
+**Island**
+- **Supply drops** in phase 3 (one in each circle during a split). Shoot the balloon to make it fall fast. Each has a gold weapon and a half or full potion.
+- **Campfires:** light one for 30 energy; it heals 4 HP/s nearby for 15 s, and standing in it burns.
+- **Vending machines** sell guns, heals and utility for 100-350 energy. There are also 17 ziplines.
+- **Storm:** the dumbbell corridor is bigger and more visible and closes behind you. Phases 4 and later lean outside the current circle, and the last circle lands fully outside. The storm music is back.
+
+**Combat and HUD**
+- **Aim down sights** with right click.
+- **Hit feedback:** the damage number above whoever you hit is the hitmarker, and headshots crunch. Red ticks show where damage came from, and white ticks show nearby footsteps.
+- **Victory recap:** slow motion and a stat card at the end of the match.
+
 ## 2.0.2: longer storm split
 
 - **Longer storm split:** 45 s telegraph (the two circles show as dotted outlines), 60 s forming at 1 damage, 90 s pinch at 1 damage, 60 s merge at 2 damage. Phases 4-7 then run as normal.
