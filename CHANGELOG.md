@@ -1,5 +1,26 @@
 # Changelog
 
+## 2.3.5: Bots 3 and brick looks
+
+**Bots 3**
+- **One enemy at a time:** a bot sticks with the same enemy for up to 8 seconds after losing sight. It pushes to where it last saw them and shoots down the builds they hide behind, and only switches if someone else hits it from close range.
+- **Peeks:** Average and Strong bots step out from behind their own wall to shoot, then step back. Strong bots are quicker, usually peek right, and prefer the revolver or AR at range.
+- **Edit peeks:** Strong bots sometimes cut a window in their own wall, shoot through it, then close it.
+- **Faster swaps** for better bots, and Strong bots follow a close shotgun shot with their SMG.
+- **Fighting in the storm:** bots only rush to rotate when they're in the storm, the circle is closing, or under 30 seconds are left. The rest of the time they fight normally, and while rotating they shoot as they run.
+- **Smarter rotations:** bots pick a spot inside both the next circle and the current safe zone, instead of waiting out in the storm.
+- **Radar:** bots show on the vault radar screens.
+
+**Building**
+- **Rainbow bricks with holes:** pieces with see-through holes keep a rainbow look, and go back to the game's own rainbow once they're whole.
+- **Blue blueprint:** bricks still to come (while a piece charges up, or while you repair it) show as see-through blue.
+- **Edited pieces** show the same bricks as the rest of the piece, with holes, cracks and all.
+- **Collapse:** unsupported pieces fall one every 0.5 seconds.
+
+**Controls and guns**
+- **Slot keys 1-5** in build mode leave build mode and hold that slot.
+- **Shotgun:** aiming in doesn't change its spread, and the spread is 30% tighter.
+
 ## 2.3.4: edits, peeks and bot fixes
 
 **Building and editing**
