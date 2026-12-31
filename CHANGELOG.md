@@ -1,5 +1,33 @@
 # Changelog
 
+## 2.3.4: edits, peeks and bot fixes
+
+**Building and editing**
+- **Edit max HP:** windows and doors 250, corners (3-tile L or 2x2) and the diagonal 200, and anything cut across a full row (half wall, low wall, arch) 150. Floors, stairs and plain walls stay at 300.
+- **Edits don't cost health any more.** A piece remembers its health: a full wall edited to a window shows 250/250, and resetting it shows 300/300 again. Damage taken while edited comes off what you see.
+- **Peanut butter edits:** the 3-tile corner edits (like bottom-left, left, bottom) now work and cut out just those 3 tiles.
+- **See-through holes:** missing bricks are real holes you can see through, not black patches.
+- If an edit is refused, the game log says which tiles were picked.
+
+**Aiming**
+- **Aim fix:** with a wall close behind you, the camera moves in, and aiming now goes from where you actually see. Edit tile highlights, the build HP bar, the pickaxe and shots all follow your crosshair.
+- **Right-hand peeks:** if your crosshair is past a wall's edge, your shot hits what it's on.
+- **The build HP bar** shows the piece under your crosshair, not one behind you.
+
+**Movement**
+- **Steep rock and hills:** ground too steep to walk on slides you down, so you can't climb it and get wedged.
+- **Unstuck:** if you're wedged and can't move for over a second, you're nudged out to open space.
+
+**Bots**
+- **Bots build now:** their building was failing every time.
+- **Better storm rotations:**
+  - bots no longer stand still while choosing between a zipline and the safe zone;
+  - they give up on a zipline they can't reach;
+  - they walk straight to safety if they stop getting closer;
+  - they head for the merge spot as soon as a split is about to merge.
+- **The storm comes first:** bots in the storm only stop to fight an enemy who is right next to them, and only when they're healthy.
+- The game log now shows each bot's tier on eliminations, and what a bot was doing when the storm got it.
+
 ## 2.3.3: smarter bots, better lobby
 
 **Bots**
